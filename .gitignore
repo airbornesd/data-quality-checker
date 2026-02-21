@@ -1,0 +1,31 @@
+# python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environment
+venv/
+.env/
+.venv/
+
+# logs
+logs/
+
+# data outputs
+data/
+
+# mac
+.DS_Store
+
+# vscode
+.vscode/
+
+# pycache in subfolders
+**/__pycache__/
+
+# pytest cache (future use)
+.pytest_cache/
+
+# coverage reports (future use)
+htmlcov/
+.coverage
